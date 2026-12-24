@@ -5,7 +5,12 @@
 	"name": "Gibs and Gunpowder",
 	"description": "Minecraft... with guns. Comically violent guns.",
 	"authors": ["Gerald"],
-	"license": "All-Rights-Reserved",
+	"contact": {
+		"homepage": "https://github.com/retro-specced/gibs-and-gunpowder",
+		"sources": "https://github.com/retro-specced/gibs-and-gunpowder",
+		"issues": "https://github.com/retro-specced/gibs-and-gunpowder/issues"
+	},
+	"license": "LGPL-3.0-or-later",
 	"environment": "*",
 	"entrypoints": {
 		"main": ["gibsandgunpowder.GibsAndGunpowder"],

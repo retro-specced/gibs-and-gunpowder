@@ -23,8 +23,10 @@ A Fabric mod for Minecraft Java 26.4.1 with nine guns, grenades, exploding chick
 
 You need Minecraft Java 26.4.1, [Fabric Loader](https://fabricmc.net/use/) 0.20.1 or newer, and [Fabric API](https://modrinth.com/mod/fabric-api).
 
-1. Build the mod with the steps further down.
-2. Put `build/libs/gibs-and-gunpowder-1.0.0.jar` in your `mods` folder, next to Fabric API.
+1. Download the mod from the [latest release](https://github.com/retro-specced/gibs-and-gunpowder/releases/latest).
+2. Put the `.jar` file in your `mods` folder, next to Fabric API. In Prism Launcher, use **Add file** on the instance's **Mods** page.
+
+To play with friends, the server and everyone on it need the mod. That hasn't been tested yet, so do say how it goes.
 
 Use a new world or a copy. Opening an older world in 26.4.1 upgrades it for good, and removing the mod later deletes its items from any world that had them.
 
@@ -78,7 +80,7 @@ Craft the goggles together with the tactical helmet to attach them. The helmet k
 
 Everyone's explosions break blocks. Turn off the `mobGriefing` game rule if you don't want mobs' rockets to.
 
-## Build it
+## Build it yourself
 
 You only need Docker. Nothing else is installed on your computer.
 
@@ -106,6 +108,8 @@ The mod lands in `build/libs/`. To run all the tests, use `dev/client-test.sh`. 
 
 The sounds are public domain recordings, listed in [CREDITS.md](CREDITS.md). Built with Claude Code.
 
-No licence has been chosen yet, so all rights are reserved for now.
+## Licence
+
+[LGPL-3.0-or-later](LICENSE). You can use, share and change the mod, and put it in modpacks. If you share a changed version, its source has to stay open too. The sound recordings are public domain.
 
 This is a fan-made mod. It isn't made or approved by Mojang or Microsoft.
