@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "gibs_and_gunpowder:gun_barrel",
+    "T": "gibs_and_gunpowder:firing_mechanism",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "BT",
+    " P"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:pistol"
+  }
+}

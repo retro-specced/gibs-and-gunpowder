@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:tnt",
+    "minecraft:iron_ingot",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:rocket",
+    "count": 2
+  }
+}

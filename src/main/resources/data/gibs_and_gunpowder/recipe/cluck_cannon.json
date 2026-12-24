@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "gibs_and_gunpowder:gun_barrel",
+    "T": "gibs_and_gunpowder:firing_mechanism",
+    "H": "minecraft:hopper",
+    "W": "minecraft:hay_block",
+    "C": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    " H ",
+    "BCW",
+    " TC"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:cluck_cannon"
+  }
+}

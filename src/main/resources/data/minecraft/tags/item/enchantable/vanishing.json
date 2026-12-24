@@ -1,0 +1,13 @@
+{
+  "values": [
+    "gibs_and_gunpowder:pistol",
+    "gibs_and_gunpowder:revolver",
+    "gibs_and_gunpowder:smg",
+    "gibs_and_gunpowder:pump_shotgun",
+    "gibs_and_gunpowder:assault_rifle",
+    "gibs_and_gunpowder:sniper_rifle",
+    "gibs_and_gunpowder:gatling_gun",
+    "gibs_and_gunpowder:rocket_launcher",
+    "gibs_and_gunpowder:cluck_cannon"
+  ]
+}

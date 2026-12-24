@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "gibsandgunpowder.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BehaviorUtilsMixin",
+		"MobMixin",
+		"PiglinAiMixin",
+		"PiglinMixin",
+		"PillagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

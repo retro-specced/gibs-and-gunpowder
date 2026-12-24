@@ -1,0 +1,1 @@
+{"model": {"type": "minecraft:condition", "property": "minecraft:has_component", "component": "gibs_and_gunpowder:goggles_on", "on_true": {"type": "minecraft:model", "model": "gibs_and_gunpowder:item/goggles_helmet_1"}, "on_false": {"type": "minecraft:model", "model": "gibs_and_gunpowder:item/goggles_helmet_0"}}}

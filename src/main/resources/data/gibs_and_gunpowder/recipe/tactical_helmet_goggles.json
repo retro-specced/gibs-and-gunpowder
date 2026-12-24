@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "input": "gibs_and_gunpowder:tactical_helmet",
+  "material": "gibs_and_gunpowder:night_vision_goggles",
+  "result": {
+    "id": "gibs_and_gunpowder:tactical_helmet_goggles"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:dispenser",
+    "I": "minecraft:iron_block",
+    "R": "minecraft:blaze_rod",
+    "T": "gibs_and_gunpowder:firing_mechanism"
+  },
+  "pattern": [
+    "DII",
+    "RT "
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:rocket_launcher"
+  }
+}

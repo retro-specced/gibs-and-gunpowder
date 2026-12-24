@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "gibs_and_gunpowder:gun_barrel",
+    "T": "gibs_and_gunpowder:firing_mechanism",
+    "G": "minecraft:gold_ingot",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "BG ",
+    " TG",
+    "  L"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:revolver"
+  }
+}

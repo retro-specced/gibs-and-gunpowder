@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:gunpowder",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:hand_grenade"
+  }
+}

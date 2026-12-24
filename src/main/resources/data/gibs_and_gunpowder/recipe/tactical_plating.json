@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:iron_ingot",
+    "minecraft:leather",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:tactical_plating",
+    "count": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+	"schemaVersion": 1,
+	"id": "gibs_and_gunpowder_test",
+	"version": "1.0.0",
+	"name": "Gibs and Gunpowder tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["gibsandgunpowder.test.GunGameTest", "gibsandgunpowder.test.ArsenalGameTest", "gibsandgunpowder.test.GunmenGameTest", "gibsandgunpowder.test.WorldGameTest"],
+		"fabric-client-gametest": ["gibsandgunpowder.test.PistolClientTest", "gibsandgunpowder.test.ArsenalClientTest", "gibsandgunpowder.test.TestRoomClientTest", "gibsandgunpowder.test.GoreClientTest", "gibsandgunpowder.test.GearClientTest"]
+	}
+}

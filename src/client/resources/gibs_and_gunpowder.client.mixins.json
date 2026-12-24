@@ -1,0 +1,23 @@
+{
+	"required": true,
+	"package": "gibsandgunpowder.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AimViewMixin",
+		"FirstPersonHandsMixin",
+		"GunPoseMixin",
+		"HelmetGogglesMixin",
+		"HideBurstMobsMixin",
+		"LivingEntityRendererInvoker",
+		"ModelPartAccessor",
+		"MouseHandlerMixin",
+		"NoPoofMixin",
+		"ScopeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

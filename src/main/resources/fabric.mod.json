@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "gibs_and_gunpowder",
+	"version": "${version}",
+	"name": "Gibs and Gunpowder",
+	"description": "Minecraft... with guns. Comically violent guns.",
+	"authors": ["Gerald"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["gibsandgunpowder.GibsAndGunpowder"],
+		"client": ["gibsandgunpowder.client.GibsAndGunpowderClient"]
+	},
+	"mixins": [
+		"gibs_and_gunpowder.mixins.json",
+		{
+			"config": "gibs_and_gunpowder.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

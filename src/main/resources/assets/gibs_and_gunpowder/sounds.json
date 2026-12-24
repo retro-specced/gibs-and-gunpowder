@@ -1,0 +1,146 @@
+{
+  "pistol_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.pistol_fire",
+    "sounds": [
+      "gibs_and_gunpowder:pistol_fire_1",
+      "gibs_and_gunpowder:pistol_fire_2",
+      "gibs_and_gunpowder:pistol_fire_3"
+    ]
+  },
+  "revolver_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.revolver_fire",
+    "sounds": [
+      "gibs_and_gunpowder:revolver_fire_1",
+      "gibs_and_gunpowder:revolver_fire_2"
+    ]
+  },
+  "pump_shotgun_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.pump_shotgun_fire",
+    "sounds": [
+      "gibs_and_gunpowder:pump_shotgun_fire_1",
+      "gibs_and_gunpowder:pump_shotgun_fire_2"
+    ]
+  },
+  "smg_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.smg_fire",
+    "sounds": [
+      "gibs_and_gunpowder:smg_fire_1",
+      "gibs_and_gunpowder:smg_fire_2",
+      "gibs_and_gunpowder:smg_fire_3"
+    ]
+  },
+  "assault_rifle_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.assault_rifle_fire",
+    "sounds": [
+      "gibs_and_gunpowder:assault_rifle_fire_1",
+      "gibs_and_gunpowder:assault_rifle_fire_2",
+      "gibs_and_gunpowder:assault_rifle_fire_3"
+    ]
+  },
+  "sniper_rifle_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.sniper_rifle_fire",
+    "sounds": [
+      "gibs_and_gunpowder:sniper_rifle_fire_1",
+      "gibs_and_gunpowder:sniper_rifle_fire_2"
+    ]
+  },
+  "gatling_gun_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.gatling_gun_fire",
+    "sounds": [
+      "gibs_and_gunpowder:gatling_gun_fire_1",
+      "gibs_and_gunpowder:gatling_gun_fire_2",
+      "gibs_and_gunpowder:gatling_gun_fire_3"
+    ]
+  },
+  "gatling_spin": {
+    "subtitle": "subtitles.gibs_and_gunpowder.gatling_spin",
+    "sounds": [
+      "gibs_and_gunpowder:gatling_spin"
+    ]
+  },
+  "rocket_launch": {
+    "subtitle": "subtitles.gibs_and_gunpowder.rocket_launch",
+    "sounds": [
+      "gibs_and_gunpowder:rocket_launch"
+    ]
+  },
+  "dry_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.dry_fire",
+    "sounds": [
+      "gibs_and_gunpowder:dry_fire"
+    ]
+  },
+  "magazine_out": {
+    "subtitle": "subtitles.gibs_and_gunpowder.magazine_out",
+    "sounds": [
+      "gibs_and_gunpowder:magazine_out"
+    ]
+  },
+  "magazine_in": {
+    "subtitle": "subtitles.gibs_and_gunpowder.magazine_in",
+    "sounds": [
+      "gibs_and_gunpowder:magazine_in"
+    ]
+  },
+  "shell_in": {
+    "subtitle": "subtitles.gibs_and_gunpowder.shell_in",
+    "sounds": [
+      "gibs_and_gunpowder:shell_in"
+    ]
+  },
+  "cluck_cannon_fire": {
+    "subtitle": "subtitles.gibs_and_gunpowder.cluck_cannon_fire",
+    "sounds": [
+      {
+        "name": "gibs_and_gunpowder:rocket_launch",
+        "type": "event",
+        "volume": 0.5
+      }
+    ]
+  },
+  "chicken_bomb_cluck": {
+    "subtitle": "subtitles.gibs_and_gunpowder.chicken_bomb_cluck",
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.egg",
+        "type": "event"
+      }
+    ]
+  },
+  "grenade_throw": {
+    "subtitle": "subtitles.gibs_and_gunpowder.grenade_throw",
+    "sounds": [
+      {
+        "name": "minecraft:entity.snowball.throw",
+        "type": "event"
+      }
+    ]
+  },
+  "splat": {
+    "subtitle": "subtitles.gibs_and_gunpowder.splat",
+    "sounds": [
+      "gibs_and_gunpowder:splat_1",
+      "gibs_and_gunpowder:splat_2",
+      "gibs_and_gunpowder:splat_3",
+      "gibs_and_gunpowder:splat_4"
+    ]
+  },
+  "mob_aim": {
+    "subtitle": "subtitles.gibs_and_gunpowder.mob_aim",
+    "sounds": [
+      "gibs_and_gunpowder:mob_aim"
+    ]
+  },
+  "goggles_on": {
+    "subtitle": "subtitles.gibs_and_gunpowder.goggles_on",
+    "sounds": [
+      "gibs_and_gunpowder:goggles_on"
+    ]
+  },
+  "goggles_off": {
+    "subtitle": "subtitles.gibs_and_gunpowder.goggles_off",
+    "sounds": [
+      "gibs_and_gunpowder:goggles_off"
+    ]
+  }
+}

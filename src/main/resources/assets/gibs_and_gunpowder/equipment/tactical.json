@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "gibs_and_gunpowder:tactical"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "gibs_and_gunpowder:tactical"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "gibs_and_gunpowder:tactical"
+      }
+    ]
+  }
+}

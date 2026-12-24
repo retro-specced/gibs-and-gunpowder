@@ -1,0 +1,986 @@
+{
+	"minecraft:chests/abandoned_mineshaft": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:gun_barrel",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:firing_mechanism",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 13
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:night_vision_goggles",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 96
+				}
+			]
+		}
+	],
+	"minecraft:chests/bastion_bridge": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 10
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 88
+				}
+			]
+		}
+	],
+	"minecraft:chests/bastion_hoglin_stable": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 10
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 88
+				}
+			]
+		}
+	],
+	"minecraft:chests/bastion_other": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 10
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 88
+				}
+			]
+		}
+	],
+	"minecraft:chests/bastion_treasure": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 10
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 88
+				}
+			]
+		}
+	],
+	"minecraft:chests/desert_pyramid": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:hand_grenade",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 95
+				}
+			]
+		}
+	],
+	"minecraft:chests/end_city_treasure": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 8,
+							"max": 16
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 6
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:sniper_rifle",
+					"weight": 6
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket_launcher",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_helmet",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_vest",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_trousers",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_boots",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 77
+				}
+			]
+		}
+	],
+	"minecraft:chests/jungle_temple": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:hand_grenade",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 95
+				}
+			]
+		}
+	],
+	"minecraft:chests/nether_bridge": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 10
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:rocket",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 88
+				}
+			]
+		}
+	],
+	"minecraft:chests/pillager_outpost": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 6,
+							"max": 16
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 8
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 3,
+							"max": 8
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 3
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pistol",
+					"weight": 20
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:revolver",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 70
+				}
+			]
+		}
+	],
+	"minecraft:chests/shipwreck_supply": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:hand_grenade",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 9
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pump_shotgun",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 95
+				}
+			]
+		}
+	],
+	"minecraft:chests/simple_dungeon": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:shotgun_shell",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:gun_barrel",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:firing_mechanism",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 13
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:night_vision_goggles",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 96
+				}
+			]
+		}
+	],
+	"minecraft:chests/stronghold_corridor": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 6,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 8,
+							"max": 20
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 8
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:assault_rifle",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:night_vision_goggles",
+					"weight": 6
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_helmet",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_vest",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_trousers",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_boots",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 83
+				}
+			]
+		}
+	],
+	"minecraft:chests/stronghold_crossing": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 6,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 8,
+							"max": 20
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 8
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:assault_rifle",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:night_vision_goggles",
+					"weight": 6
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_helmet",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_vest",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_trousers",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_boots",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 83
+				}
+			]
+		}
+	],
+	"minecraft:chests/village/village_weaponsmith": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 10,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:gun_barrel",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:firing_mechanism",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 8
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:pistol",
+					"weight": 8
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 92
+				}
+			]
+		}
+	],
+	"minecraft:chests/woodland_mansion": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:heavy_round",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 6,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:light_round",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 8,
+							"max": 20
+						}
+					}
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 8
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:assault_rifle",
+					"weight": 7
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:night_vision_goggles",
+					"weight": 6
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_helmet",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_vest",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_trousers",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "gibs_and_gunpowder:tactical_boots",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:empty",
+					"weight": 83
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "gibs_and_gunpowder:gun_barrel",
+    "T": "gibs_and_gunpowder:firing_mechanism",
+    "I": "minecraft:iron_ingot",
+    "L": "#minecraft:logs"
+  },
+  "pattern": [
+    "BBI",
+    "ITL",
+    " I "
+  ],
+  "result": {
+    "id": "gibs_and_gunpowder:assault_rifle"
+  }
+}
